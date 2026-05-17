@@ -141,7 +141,3 @@ Gemini 2.0 Flash Lite 免費額度充足，速度快，適合 Prototype 快速�
 - [ ] 建立 Streamlit Dashboard 供非技術人員使用
 
 ---
-
-## 作者
-
-Growth Engineer Demo — 為 Oursky 實習面試準備
